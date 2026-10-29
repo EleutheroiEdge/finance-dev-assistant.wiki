@@ -12,6 +12,6 @@ finledgerpoli reviews changes to rebalancers, optimizers, risk and tax-lot engin
 - [Security policy and private reporting](https://github.com/EleutheroiEdge/finance-dev-assistant/security/policy)
 
 ## About this wiki
-The guides in `docs/` are the reference and are versioned with the code. This wiki holds walkthroughs, FAQs and examples that link back to them.
+The guides in `docs/` are the reference and are versioned with the code. This wiki is a starting point for finding those guides. Walkthroughs, FAQs and examples will be added here, with links back to the relevant documentation.
 
 *Package: `finledgerpoli` · Command: `finassist` · License: MIT*
